@@ -23,11 +23,11 @@ const Footer = () => {
             Home
           </Link>
 
-          <Link to="/houses" className="hover:text-white transition">
+          <Link to="/house" className="hover:text-white transition">
             Houses
           </Link>
 
-          <Link to="/favorites" className="hover:text-white transition">
+          <Link to="/favorite" className="hover:text-white transition">
             Favorites
           </Link>
 

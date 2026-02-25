@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 const PageNotFound = () => {
   return (
     <div className='min-h-screen flex-col flex items-center justify-center p-8'>
-      <img className='w-100 ' src="src/assets/png-gif.gif " alt="pnf" />
+      <img className='w-100 ' src="src/assets/pnf-image.jpg " alt="pnf" />
       <h1>oh No !!</h1>
       <h1 className='text-3xl font-semibold'>
         Look Like You're Lost
